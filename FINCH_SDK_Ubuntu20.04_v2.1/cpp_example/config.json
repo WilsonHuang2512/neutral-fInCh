@@ -1,0 +1,65 @@
+{
+    "firmware": {
+        "bilateral_filter_param_d": 3,
+        "camera_exposure_time": 15000,
+        "camera_gain": 0,
+        "camera_gamma": 0.6000000238418579,
+        "confidence": 8,
+        "depth_filter_threshold": 33,
+        "fisher_confidence": -30,
+        "generate_brightness_exposure": 12000,
+        "generate_brightness_model": 1,
+        "led_current": 1023,
+        "mixed_exposure_num": 2,
+        "mixed_exposure_param_list": [
+            6000,
+            50000,
+            24000,
+            48000,
+            70000,
+            100000
+        ],
+        "mixed_led_param_list": [
+            1023,
+            1023,
+            1023,
+            1023,
+            1023,
+            1023
+        ],
+        "radius_filter_r": 9,
+        "radius_filter_threshold_num": 24,
+        "standard_plane_external_param": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "use_bilateral_filter": 1,
+        "use_depth_filter": 1,
+        "use_radius_filter": 1
+    },
+    "gui": {
+        "calibration_board": 20,
+        "exposure_model": 1,
+        "high_z_value": 3000,
+        "ip": "192.168.9.112",
+        "last_path": "../TestData",
+        "low_z_value": 300,
+        "repetition_count": 2,
+        "use_hdr_model": false
+    },
+    "sdk": {
+        "camera_type": 1,
+        "exposure_model": 1,
+        "repetition_count": 2
+    }
+}
